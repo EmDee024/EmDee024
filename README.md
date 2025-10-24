@@ -1,16 +1,16 @@
-## Hi there, [I'm olamide]! 👋
+## Hi there, I'm olamide! 👋
 
 ![Banner Image](https:/share.google/images/mS4UOGHpNJyyiWnE9)
 
 ## About Me 🚀
 
-I'm a passionate **[writer, certified nurse, aspiring clinical psychologist and software engineer]** with experience in **[creative writing and practical nursing]**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm a passionate **writer, certified nurse, aspiring clinical psychologist and software engineer** with experience in **creative writing and practical nursing**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
-- 🌱 Currently learning: **[frontend development]**
-- 🔭 Working on: **[building digital platforms that empower people to heal, learn and thrive]**
-- 🌍 Languages: **[html, javascript,CSS : English, Yoruba]**
-- 📫 How to reach me: **[olamidemercy4431@gmail.com]**
-- ⚡ Fun fact: **[I'm an INFJ-A]**
+- 🌱 Currently learning: **frontend development**
+- 🔭 Working on: **building digital platforms that empower people to heal, learn and thrive**
+- 🌍 Languages: **html, javascript,CSS : English, Yoruba**
+- 📫 How to reach me: **olamidemercy4431@gmail.com**
+- ⚡ Fun fact: **I'm an INFJ-A**
 
 ## My Skills 🧠
 
